@@ -2,15 +2,18 @@ const dropZoneS2 = document.getElementById('drop-zone-s2');
 const fileInputS2 = document.getElementById('file-s2');
 const previewS2 = document.getElementById('preview-s2');
 
+
 const dropZoneS1 = document.getElementById('drop-zone-s1');
 const fileInputS1 = document.getElementById('file-s1');
 const previewS1 = document.getElementById('preview-s1');
+
 
 const analyzeBtn = document.getElementById('analyze-btn');
 const loader = document.getElementById('loader');
 const results = document.getElementById('results');
 const riskLevel = document.getElementById('risk-level');
 const outputImg = document.getElementById('output-img');
+
 
 let selectedFileS2 = null;
 let selectedFileS1 = null;

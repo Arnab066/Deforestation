@@ -457,11 +457,11 @@ This training pipeline is separate from the active Flask prediction workflow, wh
 - Improve classification accuracy through systematic evaluation.
 - Optimize image processing for larger satellite datasets.
 
-## Contributors
+<div align="center">
 
-**Arnab Chowdhury**
+[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge)](https://deforestation-eosin.vercel.app/)
 
-[GitHub Profile](https://github.com/Arnab066)
+</div>
 
 ## License
 
